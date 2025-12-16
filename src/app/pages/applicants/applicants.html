@@ -1,0 +1,37 @@
+<nav class="kk-navbar">
+  <div class="logo">Kazi<span>Kampus</span></div>
+
+  <div class="nav-links">
+    <a routerLink="/postlistings">Post Listings</a>
+    <a routerLink="/applicants/:jobId" class="active">Applicants</a>
+  </div>
+
+  <div class="nav-icons">
+    <span class="si--notifications-alt-fill"></span>
+    <span class="iconamoon--profile-thin" routerLink="/providerprofile">
+     </span>
+  </div>
+</nav>
+
+<div class="applicants-page">
+
+  <!-- PAGE TITLE -->
+  <h1 class="title">Here are the applicants to your listing,</h1>
+
+  <!-- APPLICANTS GRID -->
+  <div class="applicants-grid">
+    <div class="app-card" *ngFor="let applicant of applicants">
+      
+      <p class="name">{{ applicant.name }}</p>
+      <p class="university">{{ applicant.university }}</p>
+      <p class="file">{{ applicant.cv }}</p>
+      <p class="file">{{ applicant.coverLetter }}</p>
+
+      <p class="skills">{{ applicant.skills }}</p>
+
+      <button class="accept-btn" [routerLink]="['/providerdashboard']">Accept Application</button>
+
+    </div>
+  </div>
+
+</div>

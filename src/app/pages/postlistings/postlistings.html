@@ -1,0 +1,60 @@
+<nav class="kk-navbar">
+  <div class="logo">Kazi<span>Kampus</span></div>
+
+  <div class="nav-links">
+    <a routerLink="/postlistings" class="active">Post Listings</a>
+    <a routerLink="/applicants/:jobId">Applicants</a>
+  </div>
+
+  <div class="nav-icons">
+    <span class="si--notifications-alt-fill"></span>
+    <span class="iconamoon--profile-thin" routerLink="/providerprofile">
+     </span>
+  </div>
+</nav>
+
+<div class="post-listing-page">
+
+  <h1 class="page-title">Post a new listing</h1>
+
+  <form class="listing-form" (ngSubmit)="submitListing()">
+
+    <div class="field">
+      <label>Job/Role</label>
+      <input type="text" [(ngModel)]="form.job" name="job" required />
+    </div>
+
+    <div class="field">
+      <label>Business Name</label>
+      <input type="text" [(ngModel)]="form.business" name="business" required />
+    </div>
+
+    <div class="field">
+      <label>Short Description</label>
+      <input type="text" [(ngModel)]="form.shortDesc" name="shortDesc" required />
+    </div>
+
+    <div class="field">
+      <label>Full description and requirements</label>
+      <input type="text" [(ngModel)]="form.fullDesc" name="fullDesc" required />
+    </div>
+
+    <div class="field">
+      <label>Location</label>
+      <input type="text" [(ngModel)]="form.location" name="location" required />
+    </div>
+
+    <div class="field">
+      <label>Payment amount</label>
+      <input type="text" [(ngModel)]="form.payment" name="payment" required />
+    </div>
+
+    <div class="field">
+      <label>Expiry date of listing</label>
+      <input type="date" [(ngModel)]="form.expiry" name="expiry" required />
+    </div>
+
+    <button class="post-btn" type="submit">Post Listing</button>
+
+  </form>
+</div>

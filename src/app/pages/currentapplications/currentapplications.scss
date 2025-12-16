@@ -1,0 +1,175 @@
+/* GLOBAL */
+* {
+  font-family: "Playfair Display", serif !important;
+  color: #fff;
+}
+
+html, body {
+  background: #000;
+  overflow-x: hidden;
+}
+
+/* NAVBAR */
+.kk-navbar {
+  padding: 30px 20px;
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+  gap: 300px;
+  background-color: #000;
+  height: 40px;
+  white-space: nowrap;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 600;
+
+  span {
+    color: #ff6a00;
+  }
+}
+
+.nav-links {
+  display: flex;
+  gap: 60px;
+
+  a {
+    color: #fff;
+    font-size: 18px;
+    text-decoration: none;
+    white-space: nowrap;
+
+    &.active,
+    &:hover {
+      color: #ff6a00;
+    }
+  }
+}
+
+.nav-icons {
+  display: flex;
+  gap: 20px;
+
+  .nav-icon {
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+}
+.si--notifications-alt-fill {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23F24822' fill-rule='evenodd' d='M5 18a1 1 0 0 1-.894-1.447L6 12.764V10c0-3.728 2.55-6.86 6-7.748c3.45.888 6 4.02 6 7.748v2.764l1.894 3.789A1 1 0 0 1 19 18zm3.126 1a4.002 4.002 0 0 0 7.748 0z' clip-rule='evenodd'/%3E%3C/svg%3E");
+}
+.iconamoon--profile-thin {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23F24822' stroke-width='1'%3E%3Cpath stroke-linejoin='round' d='M4 18a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z'/%3E%3Ccircle cx='12' cy='7' r='3'/%3E%3C/g%3E%3C/svg%3E");
+}
+/* PAGE WRAPPER */
+.page-wrapper {
+  padding: 10px 60px;
+  background-color: #000;
+}
+
+.title {
+  font-size: 38px;
+  margin-bottom: 40px;
+}
+
+/* APPLICATION CARDS */
+.applications-list {
+  display: flex;
+  flex-direction: column;
+  margin-left: 55px;
+  gap: 60px;
+}
+
+.application-card {
+  width: 100%;
+  max-width: 900px;
+
+  background: linear-gradient(145deg, #ff6a00 0%, #0f0f0f 70%);
+  padding: 40px;
+  border-radius: 35px;
+  box-shadow: 0px 12px 40px rgba(255, 100, 20, 0.25);
+}
+
+.job-title {
+  font-size: 26px;
+  margin-bottom: 5px;
+}
+
+.company {
+  font-size: 18px;
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 25px;
+}
+
+.description {
+  font-size: 18px;
+  max-width: 650px;
+  line-height: 1.5;
+  margin-bottom: 35px;
+}
+
+/* META INFORMATION */
+.meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.location {
+  font-size: 18px;
+
+  span {
+    color: rgba(255,255,255,0.7);
+  }
+}
+
+.expiry {
+  font-size: 18px;
+}
+
+.applicants {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  .app-icon {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+/* STATUS BUTTON */
+.status-btn {
+  width: 60%;
+  margin: 0 auto;
+  display: block;
+
+  padding: 16px 0;
+  border: none;
+  background: #000;
+  border-radius: 40px;
+  color: #ff6a00;
+  font-size: 18px;
+  cursor: pointer;
+
+  &:hover {
+    opacity: 0.8;
+  }
+}

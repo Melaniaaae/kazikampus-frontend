@@ -1,0 +1,113 @@
+/* GLOBAL */
+* {
+  font-family: "Playfair Display", serif !important;
+  color: black;
+}
+
+html, body {
+  background: #000;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* PAGE LAYOUT */
+.page-container {
+  width: 100%;
+  min-height: 100vh;
+  padding-top: 100px; /* space above card like screenshot */
+  display: flex;
+  justify-content: center;
+  background-color: #000;
+}
+
+/* MAIN GIG CARD */
+.gig-card {
+  width: 80%;
+  height: 50%;
+  max-width: 900px;
+  background: linear-gradient(149deg, #ff6a00 0%, #0a0a0a 90%);
+  padding: 30px;
+  border-radius: 45px;
+  box-shadow: 0px 12px 40px rgba(255, 100, 20, 0.25);
+}
+
+/* TITLES */
+.gig-title {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.company {
+  font-size: 20px;
+  color: #e6e6e6;
+  margin-bottom: 25px;
+}
+
+/* DESCRIPTION */
+.description {
+  font-size: 18px;
+  line-height: 1.5;
+  margin-bottom: 40px;
+}
+
+/* SALARY */
+.salary {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+/* META ROW */
+.meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.meta-left {
+  font-size: 18px;
+
+  p {
+    margin: 3px 0;
+  }
+}
+
+.meta-center {
+  font-size: 18px;
+}
+
+.meta-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  .icon-applicants {
+    width: 28px;
+    height: 28px;
+  }
+
+  .applicants {
+    font-size: 18px;
+  }
+}
+
+/* APPLY BUTTON */
+.apply-btn {
+  width: 60%;
+  margin: 0 auto;
+  display: block;
+
+  padding: 16px 0;
+  border: none;
+  border-radius: 40px;
+  background: #000;
+  color: #ff6a00;
+  font-size: 20px;
+  cursor: pointer;
+  text-align: center;
+
+  &:hover {
+    opacity: 0.85;
+  }
+}

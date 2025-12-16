@@ -1,0 +1,123 @@
+<nav class="kk-navbar">
+  <div class="logo">Kazi<span>Kampus</span></div>
+
+  <div class="nav-links">
+     <a routerLink="/browsegigs">Browse Gigs</a>
+    <a routerLink="/currentapplications">Current Applications</a> 
+  </div>
+
+  <div class="nav-icons">
+    <span class="si--notifications-alt-fill"></span>
+    <span class="iconamoon--profile-thin" routerLink="/profile">
+     </span>
+  </div>
+</nav>
+
+<main class="main-content">
+    
+    <!-- Greeting -->
+     <div class="profile-header">
+    <h1 class="greeting">Hey {{ userName }},</h1> <a routerLink="/login" class="logout">Logout</a>
+     </div>
+    <!-- Complete Profile Section -->
+    <section class="complete-profile-section">
+      <h2 class="section-title">Complete your profile</h2>
+
+      <!-- Upload Cards -->
+      <div class="upload-cards">
+        <!-- CV Upload Card -->
+        <div class="upload-card" (click)="openUploadModal('cv')">
+          <p class="upload-text">
+            Upload your CV<br>
+            for ease when<br>
+            applying.
+          </p>
+        </div>
+
+        <!-- Cover Letter Upload Card -->
+        <div class="upload-card" (click)="openUploadModal('coverLetter')">
+          <p class="upload-text">
+            Upload your<br>
+            cover letter.
+          </p>
+        </div>
+      </div>
+    </section>
+      <app-upload-modal
+  *ngIf="showUploadModal"
+  (close)="closeUploadModal()">
+        </app-upload-modal>
+
+    <!-- Add Skill Section -->
+    <section class="add-skill-section">
+      <h2 class="section-title">Add skill</h2>
+      
+      <!-- Skills List -->
+      <div class="skills-list" *ngIf="skills.length > 0">
+        <div class="skill-tag" *ngFor="let skill of skills; let i = index">
+          <span>{{ skill.name }}</span>
+          <button class="remove-skill-btn" (click)="removeSkill(i)" aria-label="Remove skill">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Add Skill Input -->
+      <div class="add-skill-input">
+        <label for="skillInput" class="skill-label">Skill*</label>
+        <input 
+          type="text" 
+          id="skillInput"
+          class="skill-input"
+          placeholder="(ex: Project Management)"
+          [(ngModel)]="newSkill"
+          (keyup.enter)="addSkill()"
+        />
+        <button 
+          class="add-skill-btn" 
+          (click)="addSkill()"
+          [disabled]="!newSkill.trim()"
+        >
+          Add Skill
+        </button>
+      </div>
+    </section>
+
+   <div class="saved-section">
+  <h1 class="section-title">Saved Gigs</h1>
+
+  <div class="gigs-list">
+    <div class="gig-card" *ngFor="let saved of savedGigs">
+      
+      <div class="gig-header">
+        <div>
+          <h2>{{ saved.title }}</h2>
+          <p class="company">{{ saved.company }}</p>
+        </div>
+        <img src="assets/icons/bookmark.jpg" class="bookmark" />
+      </div>
+
+      <p class="description">{{ saved.description }}</p>
+
+      <div class="meta">
+        <div class="location">
+          {{ saved.location }} <br />
+          <span>{{ saved.posted }}</span>
+        </div>
+
+        <div class="applicants">
+          <img src="assets/icons/groups.jpg" class="icon-app" />
+          <span>{{ saved.applicants }} Applicants</span>
+        </div>
+      </div>
+
+      <button class="details-btn" [routerLink]="['/gigdetails', saved.id]">
+        View Details
+      </button>
+
+    </div>
+  </div>
+</div>

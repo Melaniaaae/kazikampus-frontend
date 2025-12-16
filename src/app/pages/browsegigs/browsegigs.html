@@ -1,0 +1,73 @@
+<!-- LOAD FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- NAVIGATION -->
+<nav class="kk-navbar">
+  <div class="logo">Kazi<span>Kampus</span></div>
+
+  <div class="nav-links">
+    <a routerLink="/browsegigs" class="active">Browse Gigs</a>
+    <a routerLink="/currentapplications">Current Applications</a>
+  </div>
+
+  <div class="nav-icons">
+    <span class="si--notifications-alt-fill"></span>
+    <span class="iconamoon--profile-thin" routerLink="/profile">
+     </span>
+  </div>
+</nav>
+
+<!-- PAGE CONTENT -->
+<div class="browse-page">
+   <div class="section-header">
+    <h1 class="title">Find Opportunities</h1> <a routerLink="/studentdashboard" class="back-home">Back Home</a>
+ 
+   </div>
+   <!-- FILTER SECTION -->
+  <h2 class="filters-title">Filters</h2>
+
+  <div class="filters">
+    <button class="filter-btn">Gig Type</button>
+    <button class="filter-btn">Sector</button>
+    <button class="filter-btn">Location</button>
+  </div>
+
+  <!-- OPPORTUNITY COUNTER -->
+  <h3 class="opportunity-count">Showing {{ gigs.length }} opportunities</h3>
+
+  <!-- GIGS LIST -->
+  <div class="gigs-list">
+    <div class="gig-card" *ngFor="let gig of gigs">
+      
+      <div class="gig-header">
+        <div>
+          <h2>{{ gig.title }}</h2>
+          <p class="company">{{ gig.company }}</p>
+        </div>
+
+        <div class="bookmark">
+          <img src="assets/icons/bookmark.jpg" class="icon-img" />
+        </div>
+      </div>
+
+      <p class="description">{{ gig.description }}</p>
+
+      <div class="meta">
+        <div class="location">
+          {{ gig.location }} <br />
+          <span>{{ gig.posted }}</span>
+        </div>
+
+        <div class="applicants">
+          <img src="assets/icons/groups.jpg" class="icon-img small" />
+          <span>{{ gig.applicants }} Applicants</span>
+        </div>
+      </div>
+
+      <button class="details-btn" [routerLink]="['/gigdetails', gig.id]">
+        View Details
+      </button>
+    </div>
+  </div>
+
+</div>

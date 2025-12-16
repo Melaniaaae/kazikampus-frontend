@@ -1,0 +1,134 @@
+/* GLOBAL */
+* {
+  font-family: "Playfair Display", serif !important;
+  color: #fff;
+}
+
+html, body {
+  background: #000;
+  overflow-x: hidden;
+}
+
+/* NAVBAR */
+.kk-navbar {
+  padding: 30px 20px;
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+  gap: 300px;
+  background-color: #000;
+  height: 40px;
+  white-space: nowrap;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 600;
+
+  span {
+    color: #ff6a00;
+  }
+}
+
+.nav-links {
+  display: flex;
+  gap: 60px;
+
+  a {
+    color: #fff;
+    font-size: 18px;
+    text-decoration: none;
+
+    &.active,
+    &:hover {
+      color: #ff6a00;
+    }
+  }
+}
+
+.nav-icons {
+  display: flex;
+  gap: 20px;
+
+  .nav-icon {
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+    white-space: nowrap;
+
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+}
+.si--notifications-alt-fill {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23F24822' fill-rule='evenodd' d='M5 18a1 1 0 0 1-.894-1.447L6 12.764V10c0-3.728 2.55-6.86 6-7.748c3.45.888 6 4.02 6 7.748v2.764l1.894 3.789A1 1 0 0 1 19 18zm3.126 1a4.002 4.002 0 0 0 7.748 0z' clip-rule='evenodd'/%3E%3C/svg%3E");
+}
+.iconamoon--profile-thin {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23F24822' stroke-width='1'%3E%3Cpath stroke-linejoin='round' d='M4 18a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z'/%3E%3Ccircle cx='12' cy='7' r='3'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.post-listing-page {
+  padding: 3px 70px;
+  font-family: "Playfair Display", serif;
+  color: white;
+  background: black;
+  min-height: 100vh;
+}
+
+.page-title {
+  font-size: 42px;
+  margin-bottom: 40px;
+}
+
+.listing-form {
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+  margin-left: 45px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  label {
+    font-size: 20px;
+  }
+
+  input {
+    width: 90%;
+    padding: 22px;
+    font-size: 18px;
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    background: linear-gradient(90deg, #ff6a00, #242424);
+  }
+}
+
+.post-btn {
+  width: 70%;
+  margin: 0 auto;
+  padding: 18px;
+  background: #ff5500;
+  border: none;
+  border-radius: 40px;
+  font-size: 20px;
+  cursor: pointer;
+
+  &:hover {
+    opacity: 0.8;
+  }
+}

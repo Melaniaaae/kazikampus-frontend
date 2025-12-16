@@ -1,0 +1,36 @@
+<div class="overlay">
+  <div class="modal">
+
+    <!-- HEADER -->
+    <div class="modal-header">
+      <div>
+        <h2>File Upload</h2>
+        <p>Upload your CV and Cover Letter here.</p>
+      </div>
+      <span class="close-btn" (click)="closeModal()">✕</span>
+    </div>
+
+    <!-- DROP ZONE -->
+    <label class="drop-zone">
+      <input type="file" multiple hidden (change)="onFileSelect($event)" />
+      <div class="drop-content">
+        <span class="icon">☁</span>
+        <p>Drag your file(s) or browse</p>
+        <small>Max 30mb files are allowed.</small>
+      </div>
+    </label>
+
+    <!-- FILE LIST -->
+    <div class="file-list" *ngFor="let file of files; let i = index">
+      <div class="file-card">
+        <div>
+          <strong>{{ file.name }}</strong>
+          <span>{{ (file.size / 1024 / 1024).toFixed(1) }} mb</span>
+        </div>
+        <button class="delete-btn" (click)="removeFile(i)">🗑</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+

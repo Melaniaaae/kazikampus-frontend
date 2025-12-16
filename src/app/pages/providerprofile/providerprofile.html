@@ -1,0 +1,76 @@
+<head>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+</head>
+
+<nav class="kk-navbar">
+  <div class="logo">Kazi<span>Kampus</span></div>
+
+  <div class="nav-links">
+    <a routerLink="/postlistings">Post Listings</a>
+    <a routerLink="/applicants/:jobId">Applicants</a>
+  </div>
+
+  <div class="nav-icons">
+    <span class="si--notifications-alt-fill"></span>
+    <span class="iconamoon--profile-thin" routerLink="/providerprofile">
+     </span>
+  </div>
+</nav>
+
+
+<div class="profile-page">
+
+  <!-- HEADER -->
+  <div class="profile-header">
+  <div class="profile-text">
+    <h1 class="greeting">Hey Mel{{ userName }},</h1>
+    <p class="subtitle">Update or change your profile info.</p>
+  </div>
+
+  <a routerLink="/login" class="logout">Logout</a>
+</div>
+
+
+  <!-- INFO SECTION -->
+  <div class="info-section">
+
+    <!-- EMAIL -->
+    <div class="info-row">
+      <div>
+        <h3>Current Email</h3>
+        <p>{{ provider.email }}</p>
+      </div>
+       <button class="change-btn" (click)="changeEmail()">Change</button>
+    
+    </div>
+
+    <hr />
+
+    <!-- PHONE -->
+    <div class="info-row">
+      <div>
+        <h3>Current Phone number</h3>
+        <p>{{ provider.phone }}</p>
+      </div>
+
+      <button class="change-btn" (click)="changePhone()">Change</button>
+    </div>
+
+    <hr />
+
+    <!-- PASSWORD -->
+    <div class="info-row">
+      <div>
+        <h3>Current Password</h3>
+        <p>{{ provider.password }}</p>
+      </div>
+
+      <button class="change-btn" (click)="changePassword()">Change</button>
+    </div>
+
+  </div>
+
+</div>

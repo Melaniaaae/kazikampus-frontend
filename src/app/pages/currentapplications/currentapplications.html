@@ -1,0 +1,49 @@
+<nav class="kk-navbar">
+  <div class="logo">Kazi<span>Kampus</span></div>
+
+  <div class="nav-links">
+      <a routerLink="/browsegigs">Browse Gigs</a>
+    <a routerLink="/currentapplications" class="active">Current Applications</a>  
+  </div>
+
+  <div class="nav-icons">
+    <span class="si--notifications-alt-fill"></span>
+    <span class="iconamoon--profile-thin" routerLink="/profile">
+     </span>
+  </div>
+</nav>
+
+<div class="page-wrapper">
+  <h1 class="title">Here are your current applications</h1>
+
+  <div class="applications-list">
+    <div class="application-card" *ngFor="let app of applications">
+
+      <h2 class="job-title">{{ app.title }}</h2>
+      <p class="company">{{ app.company }}</p>
+
+      <p class="description">{{ app.description }}</p>
+
+      <div class="meta-row">
+
+        <div class="location">
+          {{ app.location }} <br>
+          <span>{{ app.posted }}</span>
+        </div>
+
+        <div class="expiry">
+          Expiring {{ app.expiring }}
+        </div>
+
+        <div class="applicants">
+          <img src="assets/icons/groups.jpg" class="app-icon" />
+          <span>{{ app.applicants }} Applicants</span>
+        </div>
+
+      </div>
+
+      <button class="status-btn">Application Pending</button>
+
+    </div>
+  </div>
+</div>

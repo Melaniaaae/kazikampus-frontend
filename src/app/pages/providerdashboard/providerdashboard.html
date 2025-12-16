@@ -1,0 +1,54 @@
+<nav class="kk-navbar">
+  <div class="logo">Kazi<span>Kampus</span></div>
+
+  <div class="nav-links">
+    <a routerLink="/postlistings">Post Listings</a>
+    <a routerLink="/applicants/:jobId">Applicants</a>
+  </div>
+
+  <div class="nav-icons">
+    <span class="si--notifications-alt-fill"></span>
+    <span class="iconamoon--profile-thin" routerLink="/providerprofile">
+     </span>
+  </div>
+</nav>
+ 
+ <div class="provider-dashboard">
+
+  <h1 class="welcome">Hey Techhub Kenya,</h1>
+  <p class="subtitle">Here are your active listings</p>
+
+  <div class="gigs-list">
+
+    <div class="gig-card" *ngFor="let gig of providerListings">
+      <div class="gig-header">
+        <div>
+          <h2>{{ gig.title }}</h2>
+          <p class="company">{{ gig.company }}</p>
+        </div>
+        <img src="assets/icons/bookmark.jpg" class="bookmark" />
+      </div>
+
+      <p class="description">{{ gig.description }}</p>
+
+      <div class="meta">
+        <div class="location">
+          {{ gig.location }} <br />
+          <span>{{ gig.posted }}</span>
+        </div>
+
+        <div class="applicants">
+          <img src="assets/icons/groups.jpg" class="icon-app" />
+          <span>{{ gig.applicants }} Applicants</span>
+        </div>
+      </div>
+
+      <button class="details-btn" [routerLink]="['/applicants', gig.id]">
+        View Applicants
+      </button>
+
+    </div>
+
+  </div>
+
+</div>

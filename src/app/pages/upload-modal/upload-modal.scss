@@ -1,0 +1,62 @@
+/* ================= OVERLAY ================= */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* ================= MODAL ================= */
+.modal {
+  width: 720px;
+  max-width: 90%;
+  padding: 40px;
+  border-radius: 32px;
+   align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(
+    135deg,
+    #ff6a00 0%,
+    #ff9c55 45%,
+    #f2c1a0 100%
+  );
+
+  color: #fff;
+  position: center;
+  text-align: center;
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.5);
+}
+
+/* ================= HEADER ================= */
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  text-align: center;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+  text-align: center;
+  margin-left:240px;
+}
+
+.modal-header p {
+  margin-top: 6px;
+  font-size: 16px;
+  text-align: center;
+  margin-left:240px;
+  opacity: 0.9;
+}
+
+/* Close button */
+.close-btn {
+  font-size: 26px;
+  cursor: pointer;
+}

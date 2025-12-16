@@ -1,0 +1,44 @@
+<div class="page-container">
+
+  <div class="gig-card">
+
+    <!-- TITLE + COMPANY -->
+    <h1 class="gig-title">{{ gig?.title }}</h1>
+    <h2 class="company">{{ gig?.company }}</h2>
+
+    <!-- DESCRIPTION -->
+    <p class="description">
+      {{ gig?.description }}
+    </p>
+
+    <!-- SALARY -->
+    <p class="salary">
+      <strong>Ksh</strong> {{ gig?.salary }} per month
+    </p>
+
+    <!-- LOCATION + POSTED + EXPIRY + APPLICANTS -->
+    <div class="meta-row">
+
+      <div class="meta-left">
+        <p class="location">{{ gig?.location }}</p>
+        <p class="posted">{{ gig?.posted }}</p>
+      </div>
+
+      <div class="meta-center">
+        <p class="expiry"><strong>Expiring</strong> {{ gig?.expiring }}</p>
+      </div>
+
+      <div class="meta-right">
+        <img src="assets/icons/groups.jpg" class="icon-applicants" />
+        <span class="applicants">{{ gig?.applicants }} Applicants</span>
+      </div>
+
+    </div>
+
+    <!-- APPLY BUTTON -->
+    <button class="apply-btn" [routerLink]="['/studentdashboard']">
+        Apply
+      </button>
+  </div>
+
+</div>

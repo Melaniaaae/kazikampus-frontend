@@ -1,0 +1,107 @@
+<!-- TOP NAVIGATION -->
+ <head>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<!-- TOP NAVIGATION -->
+<nav class="kk-navbar">
+  <div class="logo">Kazi<span>Kampus</span></div>
+
+  <div class="nav-links">
+    <a routerLink="/browsegigs">Browse Gigs</a>
+    <a routerLink="/currentapplications">Current Applications</a> 
+  </div>
+
+  <div class="nav-icons">
+    <span class="si--notifications-alt-fill"></span>
+    <span class="iconamoon--profile-thin" routerLink="/profile">
+     </span>
+  </div>
+</nav>
+
+<!-- PAGE CONTENT -->
+<div class="dashboard-page">
+
+  <!-- NEW GIGS SECTION -->
+  <div class="section-header">
+    <h1>New Gigs</h1>
+   <a routerLink="/browsegigs" class="view-all">View All</a>
+
+  </div>
+  <p class="sub">Gigs that are posted recently</p>
+
+  <!-- TWO NEW GIG CARDS -->
+  <div class="gigs-list">
+    <div class="gig-card" *ngFor="let gig of newGigs">
+      <div class="gig-header">
+        <div>
+          <h2>{{ gig.title }}</h2>
+          <p class="company">{{ gig.company }}</p>
+        </div>
+        <div class="bookmark">
+             <img src="assets/icons/bookmark.jpg" class="profile-icon" />
+        </div>
+      </div>
+
+      <p class="description">{{ gig.description }}</p>
+
+      <div class="meta">
+        <div class="location">
+          {{ gig.location }} <br />
+          <span>{{ gig.posted }}</span>
+        </div>
+
+        <div class="applicants">
+          <span class="icon">
+             <img src="assets/icons/groups.jpg" class="profile-icon" />
+          </span>
+          <span>{{ gig.applicants }} Applicants</span>
+        </div>
+      </div>
+        <button class="details-btn" [routerLink]="['/gigdetails', gig.id]">
+  View Details
+</button>
+     </div>
+  </div>
+
+  <!-- RECOMMENDED SECTION -->
+  <div class="section-header second">
+    <h1>Recommended For You</h1>
+    <a class="view-all" routerLink="/browsegigs">View All</a>
+  </div>
+  <p class="sub">Based on your skills and past activity</p>
+
+  <div class="gigs-list">
+    <div class="gig-card" *ngFor="let rec of recommendedGigs">
+      <div class="gig-header">
+        <div>
+          <h2>{{ rec.title }}</h2>
+          <p class="company">{{ rec.company }}</p>
+        </div>
+        <div class="bookmark">
+             <img src="assets/icons/bookmark.jpg" class="profile-icon" />
+        </div>
+      </div>
+
+      <p class="description">{{ rec.description }}</p>
+
+      <div class="meta">
+        <div class="location">
+          {{ rec.location }} <br />
+          <span>{{ rec.posted }}</span>
+        </div>
+
+        <div class="applicants">
+          <span class="icon">
+             <img src="assets/icons/groups.jpg" class="profile-icon" />
+          </span>
+          <span>{{ rec.applicants }} Applicants</span>
+        </div>
+      </div>
+
+      <button class="details-btn" [routerLink]="['/gigdetails', rec.id]">
+  View Details
+</button>
+
+  </div>
+
+</div>
